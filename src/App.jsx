@@ -48,13 +48,13 @@ useEffect(() => {
      
 
       <div className='flex items-center gap-5 justify-center '>
-        <button className='bg-amber-500 text-black font-bold rounded p-2' onClick={()=>{
+        <button className='bg-amber-500 text-black font-bold rounded p-2 cursor-pointer active:scale-95' onClick={()=>{
         if(index>1){
           setIndex(index-1)
         }
       }}>Prev</button>
       <h2>Page {index} </h2>
-      <button className='bg-amber-500 text-black font-bold rounded p-2' onClick={()=>{
+      <button className='bg-amber-500 text-black font-bold rounded p-2 cursor-pointer active:scale-95' onClick={()=>{
         setIndex(index+1)
       }}>Next</button>
       </div>
